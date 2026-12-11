@@ -91,3 +91,60 @@
 @media(prefers-reduced-motion:reduce){.orv-stage *{animation:none!important}.orv-cursor,.orv-ring{display:none}}
 @media(max-width:900px){.hero-visual .orv{width:108%;margin-left:-4%}}
 @media(max-width:680px){.hero-visual{height:auto;margin-top:8px}.hero-visual .orv{width:112%;margin-left:-6%}.orv-caption{display:none}}
+
+/* Correction du logo « O. » */
+.brand-mark{display:flex;align-items:center;justify-content:center}
+
+/* Page mentions légales */
+.legal{max-width:760px;padding:70px 0 90px}.legal h1{font:800 clamp(30px,5vw,44px)/1.15 var(--display);color:var(--navy);letter-spacing:-1px;margin:0 0 14px}.legal h2{font:800 20px var(--display);color:var(--navy);margin:38px 0 10px}.legal p,.legal li{font-size:14px;line-height:1.85;color:#4a5a76}.legal a{color:var(--blue);text-decoration:underline}.todo{background:#fff1b8;color:#5c4400;border-radius:3px;padding:0 4px;font-weight:700}
+
+/* ===== Section animée « Qui sommes-nous » ===== */
+.oa{background:#f3f7fc;color:#0a1b3d;font-family:'DM Sans',sans-serif;padding:80px 24px;overflow:hidden;text-align:left}
+.oa *{box-sizing:border-box;margin:0;padding:0}
+.oa .oa-wrap{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:96px;align-items:center}
+.oa .oa-art{position:relative;width:100%;max-width:440px;margin:0 auto;aspect-ratio:412/500;container-type:inline-size;animation:oa-up 1s cubic-bezier(.2,.8,.2,1) both}
+.oa .oa-arch{position:absolute;inset:0;border-radius:50cqw 50cqw 20px 20px;background:linear-gradient(160deg,#eaf4ff,#d3e7fd);border:1px solid #cfe1f8;overflow:hidden;box-shadow:0 30px 70px rgba(20,60,130,.10)}
+.oa .oa-svg{position:absolute;left:0;top:0;width:100%;height:100%}
+.oa .oa-spin{transform-origin:206px 245px;animation:oa-spin 22s linear infinite}
+.oa .oa-back{transform-origin:206px 245px;animation:oa-spin 34s linear infinite reverse}
+.oa .oa-orb{position:absolute;left:27.5%;top:30.5%;width:45%;aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#fff 8%,#aed2ff);box-shadow:0 8cqw 12cqw rgba(20,80,170,.20),inset 0 0 0 1px rgba(255,255,255,.8);display:flex;align-items:center;justify-content:center;animation:oa-float 6s ease-in-out infinite}
+.oa .oa-logo{font-family:Manrope,sans-serif;font-weight:800;font-size:22cqw;line-height:1;letter-spacing:-.04em}
+.oa .oa-logo span{display:inline-block;color:#1463d8;animation:oa-dot 3s ease-in-out infinite}
+.oa .oa-plus{position:absolute;right:12%;top:15%;color:#1463d8;font-size:7cqw;line-height:1;animation:oa-spin 8s linear infinite}
+.oa .oa-tags{position:absolute;left:8.5%;bottom:7%;font-size:max(10px,2.6cqw);font-weight:700;letter-spacing:.24em;line-height:1.9;color:#3d5a85}
+.oa .oa-tags span{display:block;animation:oa-glow 4.5s ease-in-out infinite}
+.oa .oa-tags span:nth-child(2){animation-delay:1.5s}
+.oa .oa-tags span:nth-child(3){animation-delay:3s}
+.oa .oa-badge{position:absolute;right:-10%;bottom:-3%;width:35%;aspect-ratio:1;border-radius:50%;background:#1463d8;color:#fff;box-shadow:0 18px 40px rgba(20,99,216,.35);animation:oa-float 5s ease-in-out -2.5s infinite}
+.oa .oa-badge svg{position:absolute;left:0;top:0;width:100%;height:100%}
+.oa .oa-ring{transform-origin:70px 70px;animation:oa-spin 14s linear infinite}
+.oa .oa-eye{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:700;letter-spacing:.22em;color:#1463d8;margin-bottom:24px}
+.oa .oa-eye::before{content:"";width:32px;height:2px;background:#1463d8}
+.oa .oa-title{font-family:Manrope,sans-serif;font-weight:800;font-size:clamp(34px,4.4vw,58px);line-height:1.16;letter-spacing:-.03em;margin-bottom:24px}
+.oa .oa-mark{color:#1463d8;white-space:nowrap;position:relative;display:inline-block}
+.oa .oa-mark i{position:absolute;left:0;right:0;bottom:-2px;height:6px;border-radius:3px;background:#a9cdfb;transform-origin:left;animation:oa-line .9s ease-out 1s both}
+.oa .oa-text{font-size:17px;line-height:1.85;color:#4a5a76;margin-bottom:32px;max-width:600px}
+.oa .oa-steps{list-style:none;display:grid;gap:12px;margin-bottom:32px}
+.oa .oa-step{display:flex;align-items:center;gap:20px;padding:16px 20px;background:#fff;border:1px solid #e0e9f6;border-radius:12px;transition:translate .25s,box-shadow .25s,border-color .25s}
+.oa .oa-step:hover{translate:8px 0;border-color:#9cc4f7;box-shadow:0 14px 30px rgba(20,60,130,.10)}
+.oa .oa-num{flex:none;width:44px;height:44px;border-radius:10px;background:#e9f2ff;color:#1463d8;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;transition:background .25s,color .25s}
+.oa .oa-step:hover .oa-num{background:#1463d8;color:#fff}
+.oa .oa-step strong{display:block;font-size:16px;margin-bottom:3px}
+.oa .oa-step p{font-size:14px;line-height:1.5;color:#51617c}
+.oa .oa-btn{display:inline-flex;align-items:center;gap:14px;padding:19px 28px;border-radius:10px;background:#1463d8;color:#fff;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 14px 30px rgba(20,99,216,.28);transition:background .25s,translate .25s}
+.oa .oa-btn:hover{background:#0d4fb3;color:#fff;translate:0 -3px}
+.oa .oa-btn svg{transition:translate .25s}
+.oa .oa-btn:hover svg{translate:3px -3px}
+.oa .oa-in{animation:oa-up .8s cubic-bezier(.2,.8,.2,1) both}
+.oa.oa-wait .oa-in,.oa.oa-wait .oa-art,.oa.oa-wait .oa-mark i{animation-play-state:paused}
+@keyframes oa-up{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes oa-spin{to{transform:rotate(360deg)}}
+@keyframes oa-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes oa-dot{0%,100%{transform:translateY(0)}50%{transform:translateY(-.1em)}}
+@keyframes oa-glow{0%,40%,100%{color:#3d5a85}15%{color:#1463d8}}
+@keyframes oa-line{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (max-width:900px){.oa{padding:56px 20px}.oa .oa-wrap{grid-template-columns:minmax(0,1fr);gap:64px}.oa .oa-art{max-width:360px;width:88%;order:2}}
+@media (prefers-reduced-motion:reduce){.oa *{animation:none !important;transition:none !important}}
+
+.contact-grid{display:block}.contact-copy{margin-bottom:42px}.contact-forms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}.google-form-embed{display:block;width:100%;height:760px;border:0}
+@media(max-width:680px){.contact-copy{margin-bottom:32px}.contact-forms{grid-template-columns:1fr}}

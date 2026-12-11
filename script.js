@@ -34,32 +34,34 @@ window.addEventListener('scroll', () => {
 const contactForm = document.getElementById('contactForm');
 const formStatus = document.getElementById('formStatus');
 
-contactForm.addEventListener('submit', (event) => {
-  event.preventDefault();
-  const form = event.currentTarget;
-  if (!form.reportValidity()) return;
+if (contactForm) {
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    if (!form.reportValidity()) return;
 
-  const data = new FormData(form);
-  const message = [
-    'Bonjour ORVICE DIGITAL,',
-    '',
-    `Je m'appelle : ${data.get('name')}`,
-    `Mon numéro : ${data.get('phone')}`,
-    `Service souhaité : ${data.get('service')}`,
-    `Mon projet : ${data.get('message')}`,
-    '',
-    'Je souhaite discuter de ce projet avec vous.'
-  ].join('\n');
+    const data = new FormData(form);
+    const message = [
+      'Bonjour ORVICE DIGITAL,',
+      '',
+      `Je m'appelle : ${data.get('name')}`,
+      `Mon numéro : ${data.get('phone')}`,
+      `Service souhaité : ${data.get('service')}`,
+      `Mon projet : ${data.get('message')}`,
+      '',
+      'Je souhaite discuter de ce projet avec vous.'
+    ].join('\n');
 
-  const whatsappUrl = `https://wa.me/22890353562?text=${encodeURIComponent(message)}`;
-  const openedWindow = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    const whatsappUrl = `https://wa.me/22890353562?text=${encodeURIComponent(message)}`;
+    const openedWindow = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
 
-  if (openedWindow) {
-    formStatus.textContent = 'WhatsApp a été ouvert avec votre message prérempli.';
-  } else {
-    formStatus.textContent = 'Autorisez les fenêtres ouvertes pour continuer dans WhatsApp.';
-  }
-});
+    if (openedWindow) {
+      formStatus.textContent = 'WhatsApp a été ouvert avec votre message prérempli.';
+    } else {
+      formStatus.textContent = 'Autorisez les fenêtres ouvertes pour continuer dans WhatsApp.';
+    }
+  });
+}
 
 const revealTargets = document.querySelectorAll(
   '.service-card, .project, .process-step, .about-copy, .about-art, .contact-copy, .contact-form'

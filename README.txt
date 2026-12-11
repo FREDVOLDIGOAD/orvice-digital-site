@@ -6,6 +6,7 @@ Fichiers
 - style.css : design responsive bleu et blanc
 - script.js : navigation, animations, année automatique et formulaire WhatsApp
 - 404.html : page personnalisée pour les adresses introuvables
+- mentions-legales.html : mentions légales à compléter avant publication
 - robots.txt : instructions destinées aux moteurs de recherche
 - manifest.webmanifest : informations pour l'installation sur mobile
 - assets/favicon.svg : favicon vectoriel
@@ -26,6 +27,7 @@ Démarrage
 
 À personnaliser avant publication
 - Ajouter l'adresse e-mail professionnelle lorsqu'elle sera créée.
+- Compléter les informations manquantes sur la page des mentions légales (identité juridique, responsable de publication et hébergeur).
 - Remplacer les concepts de démonstration par des projets réels au fur et à mesure.
 - Ajouter le logo définitif et les photos authentiques de l'agence si disponibles.
 - Acheter/configurer un nom de domaine et un hébergement.
