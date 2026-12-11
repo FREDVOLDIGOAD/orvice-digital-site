@@ -31,6 +31,24 @@ window.addEventListener('scroll', () => {
   siteHeader.classList.toggle('scrolled', window.scrollY > 12);
 }, { passive: true });
 
+const backToTop = document.getElementById('backToTop');
+
+if (backToTop) {
+  const updateBackToTop = () => {
+    const shouldShow = window.scrollY > 80;
+    backToTop.classList.toggle('visible', shouldShow);
+    backToTop.setAttribute('aria-hidden', String(!shouldShow));
+    backToTop.tabIndex = shouldShow ? 0 : -1;
+  };
+
+  window.addEventListener('scroll', updateBackToTop, { passive: true });
+  backToTop.addEventListener('click', (event) => {
+    event.preventDefault();
+    window.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
+  });
+  updateBackToTop();
+}
+
 const contactForm = document.getElementById('contactForm');
 const formStatus = document.getElementById('formStatus');
 
